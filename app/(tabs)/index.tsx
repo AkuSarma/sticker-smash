@@ -1,18 +1,18 @@
+import domtoimage from "dom-to-image";
 import * as ImagePicker from "expo-image-picker";
 import * as MediaLibrary from "expo-media-library";
 import { useEffect, useRef, useState } from "react";
-import { ImageSourcePropType, View, StyleSheet, Platform } from "react-native";
+import { ImageSourcePropType, Platform, StyleSheet, View } from "react-native";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { captureRef } from "react-native-view-shot";
-import domtoimage from "dom-to-image";
 
-import Button from "@/components/Button";
-import ImageViewer from "@/components/ImageViewer";
-import IconButton from "@/components/IconButton";
-import CircleButton from "@/components/CircleButton";
-import EmojiPicker from "@/components/EmojiPicker";
-import EmojiList from "@/components/EmojiList";
-import EmojiSticker from "@/components/EmojiSticker";
+import Button from "@/app/components/Button";
+import CircleButton from "@/app/components/CircleButton";
+import EmojiList from "@/app/components/EmojiList";
+import EmojiPicker from "@/app/components/EmojiPicker";
+import EmojiSticker from "@/app/components/EmojiSticker";
+import IconButton from "@/app/components/IconButton";
+import ImageViewer from "@/app/components/ImageViewer";
 
 const PlaceholderImage = require("@/assets/images/background-image.png");
 
